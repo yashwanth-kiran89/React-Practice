@@ -1,0 +1,53 @@
+.list-item {
+  list-style-type: none;
+  padding: 12px;
+  border: 1px solid white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+}
+.profile-con {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  color: white;
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: 500;
+  margin-right: 5px;
+  background-color: aqua;
+}
+
+.details-con {
+  margin: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: Roboto;
+  margin-right: 15px;
+  color: white;
+}
+
+.text {
+  margin-bottom: 15px;
+}
+
+.del {
+  height: 20px;
+  width: 20px;
+  margin: 10px;
+  margin-left: 20px;
+}
+
+.del-btn {
+  border: none;
+  background-color: transparent;
+}
+
+.stars {
+  height: 15px;
+  width: 100px;
+}
